@@ -1,6 +1,6 @@
 name: Pengu Community Store registry
 version: 1
-generatedAt: 2026-11-30T04:05:10.482Z
+generatedAt: 2026-11-30T15:57:43.104Z
 source:
   guildId: "1069483280438673418"
   forums:
@@ -9,6 +9,19 @@ source:
     - kind: themes
       channelId: "1077886317364523072"
 listings:
+  - id: "1576857579139637400"
+    kind: themes
+    name: Endfield Reimagined
+    description: No description provided.
+    author:
+      name: PenguBot
+    tags:
+      - Anime
+    discordUrl: https://discord.com/channels/1069483280438673418/1576857579139637400/1576857579139637400
+    upvotes: 5
+    updatedAt: 2026-11-30T07:09:03.761Z
+    assets: []
+    enriched: true
   - id: "1574506726491816031"
     kind: plugins
     name: Friend Cleaner
@@ -71,7 +84,7 @@ listings:
       name: kyso
     tags: []
     discordUrl: https://discord.com/channels/1069483280438673418/1563456744464584835/1563456744464584835
-    upvotes: 19
+    upvotes: 21
     updatedAt: 2026-11-15T01:32:37.997Z
     assets: []
     enriched: true
