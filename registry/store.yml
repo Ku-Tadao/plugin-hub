@@ -1,6 +1,6 @@
 name: Pengu Community Store registry
 version: 1
-generatedAt: 2026-12-19T11:30:26.663Z
+generatedAt: 2026-12-19T16:32:30.118Z
 source:
   guildId: "1069483280438673418"
   forums:
@@ -9,6 +9,19 @@ source:
     - kind: themes
       channelId: "1077886317364523072"
 listings:
+  - id: "1583835083842789467"
+    kind: themes
+    name: Any Champ Theme
+    description: No description provided.
+    author:
+      name: PenguBot
+    tags:
+      - Customizable
+    discordUrl: https://discord.com/channels/1069483280438673418/1583835083842789467/1583835083842789467
+    upvotes: 0
+    updatedAt: 2026-12-19T13:15:10.580Z
+    assets: []
+    enriched: true
   - id: "1576857579139637400"
     kind: themes
     name: Endfield Reimagined
