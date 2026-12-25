@@ -1,6 +1,6 @@
 name: Pengu Community Store registry
 version: 1
-generatedAt: 2026-12-24T21:00:49.517Z
+generatedAt: 2026-12-25T01:31:22.573Z
 source:
   guildId: "1069483280438673418"
   forums:
@@ -9,6 +9,19 @@ source:
     - kind: themes
       channelId: "1077886317364523072"
 listings:
+  - id: "1585806144746692925"
+    kind: plugins
+    name: Teamfight-damage
+    description: No description provided.
+    author:
+      name: PenguBot
+    tags:
+      - Utility
+    discordUrl: https://discord.com/channels/1069483280438673418/1585806144746692925/1585806144746692925
+    upvotes: 0
+    updatedAt: 2026-12-24T23:47:28.298Z
+    assets: []
+    enriched: true
   - id: "1583835083842789467"
     kind: themes
     name: Any Champ Theme
@@ -774,19 +787,6 @@ listings:
     discordUrl: https://discord.com/channels/1069483280438673418/1485026009018273872/1485026009018273872
     upvotes: 6
     updatedAt: 2026-03-22T23:16:17.208Z
-    assets: []
-    enriched: true
-  - id: "1477651306167406592"
-    kind: plugins
-    name: Auto Champ Lock with Role Selection
-    description: No description provided.
-    author:
-      name: Reynbow
-    tags:
-      - Utility
-    discordUrl: https://discord.com/channels/1069483280438673418/1477651306167406592/1477651306167406592
-    upvotes: 8
-    updatedAt: 2026-03-15T22:32:58.929Z
     assets: []
     enriched: true
   - id: "1413095170475560960"
