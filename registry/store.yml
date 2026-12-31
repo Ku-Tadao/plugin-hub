@@ -1,6 +1,6 @@
 name: Pengu Community Store registry
 version: 1
-generatedAt: 2026-12-31T07:42:00.713Z
+generatedAt: 2026-12-31T15:58:58.907Z
 source:
   guildId: "1069483280438673418"
   forums:
@@ -9,6 +9,19 @@ source:
     - kind: themes
       channelId: "1077886317364523072"
 listings:
+  - id: "1588197583124304104"
+    kind: plugins
+    name: SkinLabs - Hide Locked Skins
+    description: No description provided.
+    author:
+      name: PenguBot
+    tags:
+      - Utility
+    discordUrl: https://discord.com/channels/1069483280438673418/1588197583124304104/1588197583124304104
+    upvotes: 2
+    updatedAt: 2026-12-31T14:10:11.471Z
+    assets: []
+    enriched: true
   - id: "1585806144746692925"
     kind: plugins
     name: Teamfight-damage
@@ -787,19 +800,6 @@ listings:
     discordUrl: https://discord.com/channels/1069483280438673418/1485026009018273872/1485026009018273872
     upvotes: 6
     updatedAt: 2026-03-22T23:16:17.208Z
-    assets: []
-    enriched: true
-  - id: "1413095170475560960"
-    kind: plugins
-    name: Hide Missions Button/Badge notification
-    description: No description provided.
-    author:
-      name: ZombieSlaya
-    tags:
-      - Utility
-    discordUrl: https://discord.com/channels/1069483280438673418/1413095170475560960/1413095170475560960
-    upvotes: 6
-    updatedAt: 2025-09-05T10:39:57.347Z
     assets: []
     enriched: true
   - id: "1373486870054441210"
